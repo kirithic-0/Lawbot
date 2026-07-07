@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Environment — never commit secrets
+.env
+.env.*
+!.env.example
+
+# Databases & persistent storage
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Vector DB
+chroma_db/
+
+# Test / scratch files
+test.pdf
+test_download.pdf
+*.pdf
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swn
